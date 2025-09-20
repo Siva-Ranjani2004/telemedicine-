@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useAuth } from '../hooks/useAuth';
+import { translateName } from '../utils/nameTranslator';
 import { 
   Users, 
   MessageCircle, 
@@ -134,7 +135,7 @@ const DoctorDashboard = () => {
     }
   ];
 
-  if (loading) {
+  if (loading || !userProfile) {
     return (
       <div className="min-h-screen flex items-center justify-center">
         <div className="loading-dots">
@@ -154,11 +155,8 @@ const DoctorDashboard = () => {
         <div className="flex items-center justify-between">
           <div>
             <h1 className="text-3xl font-bold text-gray-900 dark:text-white">
-              {t('dashboard.welcome')}, Dr. {userProfile?.name}!
+              {t('dashboard.welcome')}, {t('common.doctor')} {translateName(userProfile?.name, t)}!
             </h1>
-            <p className="text-gray-600 dark:text-gray-400 mt-2">
-              {t('dashboard.doctor.title')} • {userProfile?.domain}
-            </p>
           </div>
           <div className="text-right">
             <div className="text-sm text-gray-500 dark:text-gray-400">
@@ -197,7 +195,7 @@ const DoctorDashboard = () => {
             </div>
             <div className="ml-4">
               <p className="text-sm font-medium text-gray-600 dark:text-gray-400">
-                Pending Requests
+                {t('dashboard.pendingRequests')}
               </p>
               <p className="text-2xl font-bold text-gray-900 dark:text-white">
                 {stats.pendingRequests}

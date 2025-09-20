@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
+import { useTranslation } from 'react-i18next';
 import { useAuth } from '../hooks/useAuth';
 import { 
   FileText, 
@@ -20,6 +21,7 @@ import { getUser, subscribeToSharedReports } from '../services/api';
 import toast from 'react-hot-toast';
 
 const Reports = () => {
+  const { t } = useTranslation();
   const { userProfile } = useAuth();
   const [reports, setReports] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -485,12 +487,12 @@ const Reports = () => {
       <div className="flex items-center justify-between">
         <div>
           <h1 className="text-3xl font-bold text-gray-900 dark:text-white">
-            Medical Reports
+            {t('reports.title')}
           </h1>
           <p className="text-gray-600 dark:text-gray-400 mt-2">
             {(['doctor','admin'].includes(userProfile?.role)) 
-              ? 'View and manage patient medical reports' 
-              : 'View and manage your medical reports with offline access'
+              ? t('reports.viewAndManage')
+              : t('reports.viewAndManagePatient')
             }
           </p>
           {searchedPatient && (

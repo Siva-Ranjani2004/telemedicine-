@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { useAuth } from '../hooks/useAuth';
 import { useTheme } from '../context/ThemeContext';
 import { useLanguage } from '../context/LanguageContext';
+import { translateName } from '../utils/nameTranslator';
 import { 
   Menu, 
   X, 
@@ -40,7 +41,7 @@ const Navbar = () => {
 
   const patientNavItems = [
     { path: '/dashboard', label: t('navigation.dashboard'), icon: '🏠' },
-    { path: '/reports', label: 'Reports', icon: '📄' },
+    { path: '/reports', label: t('navigation.reports'), icon: '📄' },
     { path: '/consultations', label: t('navigation.consultations'), icon: '💬' },
     { path: '/prescriptions', label: t('navigation.prescriptions'), icon: '💊' },
     { path: '/medical-centers', label: t('navigation.medicalCenters'), icon: '🏥' },
@@ -49,7 +50,7 @@ const Navbar = () => {
 
   const doctorNavItems = [
     { path: '/doctor-dashboard', label: t('navigation.dashboard'), icon: '🏠' },
-    { path: '/reports', label: 'Reports', icon: '📄' },
+    { path: '/reports', label: t('navigation.reports'), icon: '📄' },
     { path: '/consultations', label: t('navigation.consultations'), icon: '💬' },
     { path: '/prescriptions', label: t('navigation.prescriptions'), icon: '💊' }
   ];
@@ -166,14 +167,14 @@ const Navbar = () => {
                     <User className="w-4 h-4 text-white" />
                   </div>
                   <span className="hidden md:block text-sm font-medium">
-                    {userProfile?.name || 'User'}
+                    {translateName(userProfile?.name, t)}
                   </span>
                 </button>
 
                 {isProfileOpen && (
                   <div className="absolute right-0 mt-2 w-64 glass-card rounded-lg shadow-lg z-50">
                     <div className="p-4 border-b border-gray-200 dark:border-gray-700">
-                      <p className="font-medium">{userProfile?.name}</p>
+                      <p className="font-medium">{translateName(userProfile?.name, t)}</p>
                       <p className="text-sm text-gray-600 dark:text-gray-400">{userProfile?.email}</p>
                       <p className="text-xs text-blue-600 dark:text-blue-400 capitalize">
                         {userProfile?.role} {userProfile?.domain && `• ${userProfile.domain}`}

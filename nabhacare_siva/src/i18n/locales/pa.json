@@ -25,6 +25,8 @@
   },
   "dashboard": {
     "welcome": "ਸਵਾਗਤ ਹੈ",
+    "pendingConsultations": "ਲੰਬਿਤ ਸਲਾਹ-ਮਸ਼ਵਰੇ",
+    "pendingRequests": "ਲੰਬਿਤ ਬੇਨਤੀਆਂ",
     "patient": {
       "title": "ਮਰੀਜ਼ ਡੈਸ਼ਬੋਰਡ",
       "records": "ਡਾਕਟਰੀ ਰਿਕਾਰਡ",
@@ -82,6 +84,12 @@
     "addRecord": "ਰਿਕਾਰਡ ਜੋੜੋ",
     "search": "ਰਿਕਾਰਡ ਖੋਜੋ"
   },
+  "reports": {
+    "title": "ਡਾਕਟਰੀ ਰਿਪੋਰਟਸ",
+    "recent": "ਹਾਲੀਆ ਰਿਪੋਰਟਸ",
+    "viewAndManage": "ਮਰੀਜ਼ ਦੀਆਂ ਡਾਕਟਰੀ ਰਿਪੋਰਟਸ ਦੇਖੋ ਅਤੇ ਪ੍ਰਬੰਧਿਤ ਕਰੋ",
+    "viewAndManagePatient": "ਆਫਲਾਈਨ ਪਹੁੰਚ ਦੇ ਨਾਲ ਆਪਣੀਆਂ ਡਾਕਟਰੀ ਰਿਪੋਰਟਸ ਦੇਖੋ ਅਤੇ ਪ੍ਰਬੰਧਿਤ ਕਰੋ"
+  },
   "chatbot": {
     "title": "ਲੱਛਣ ਜਾਂਚਕਰਤਾ",
     "placeholder": "ਆਪਣੇ ਲੱਛਣਾਂ ਦਾ ਵਰਣਨ ਕਰੋ...",
@@ -121,12 +129,22 @@
     "language": "ਭਾਸ਼ਾ",
     "settings": "ਸੈਟਿੰਗਜ਼",
     "profile": "ਪ੍ਰੋਫਾਈਲ",
-    "notifications": "ਸੂਚਨਾਵਾਂ"
+    "notifications": "ਸੂਚਨਾਵਾਂ",
+    "user": "ਵਰਤੋਂਕਾਰ",
+    "doctor": "ਡਾ."
+  },
+  "names": {
+    "Swetha D": "ਸਵੇਥਾ ਡੀ",
+    "John Doe": "ਜੌਨ ਡੋ",
+    "Jane Smith": "ਜੇਨ ਸਮਿਥ",
+    "राम शर्मा": "ਰਾਮ ਸ਼ਰਮਾ",
+    "ਅਮਰਜੀਤ ਸਿੰਘ": "ਅਮਰਜੀਤ ਸਿੰਘ"
   },
   "navigation": {
     "home": "ਹੋਮ",
     "dashboard": "ਡੈਸ਼ਬੋਰਡ",
     "records": "ਰਿਕਾਰਡ",
+    "reports": "ਰਿਪੋਰਟਸ",
     "consultations": "ਸਲਾਹ-ਮਸ਼ਵਰਾ",
     "prescriptions": "ਪ੍ਰੈਸਕ੍ਰਿਪਸ਼ਨ",
     "medicalCenters": "ਡਾਕਟਰੀ ਕੇਂਦਰ",

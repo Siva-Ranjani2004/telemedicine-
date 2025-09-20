@@ -25,6 +25,8 @@
   },
   "dashboard": {
     "welcome": "Welcome",
+    "pendingConsultations": "Pending Consultations",
+    "pendingRequests": "Pending Requests",
     "patient": {
       "title": "Patient Dashboard",
       "records": "Medical Records",
@@ -82,6 +84,12 @@
     "addRecord": "Add Record",
     "search": "Search Records"
   },
+  "reports": {
+    "title": "Medical Reports",
+    "recent": "Recent Reports",
+    "viewAndManage": "View and manage patient medical reports",
+    "viewAndManagePatient": "View and manage your medical reports with offline access"
+  },
   "chatbot": {
     "title": "Symptom Checker",
     "placeholder": "Describe your symptoms...",
@@ -121,12 +129,22 @@
     "language": "Language",
     "settings": "Settings",
     "profile": "Profile",
-    "notifications": "Notifications"
+    "notifications": "Notifications",
+    "user": "User",
+    "doctor": "Dr."
+  },
+  "names": {
+    "Swetha D": "Swetha D",
+    "John Doe": "John Doe",
+    "Jane Smith": "Jane Smith",
+    "राम शर्मा": "राम शर्मा",
+    "ਅਮਰਜੀਤ ਸਿੰਘ": "ਅਮਰਜੀਤ ਸਿੰਘ"
   },
   "navigation": {
     "home": "Home",
     "dashboard": "Dashboard",
     "records": "Records",
+    "reports": "Reports",
     "consultations": "Consultations",
     "prescriptions": "Prescriptions",
     "medicalCenters": "Medical Centers",

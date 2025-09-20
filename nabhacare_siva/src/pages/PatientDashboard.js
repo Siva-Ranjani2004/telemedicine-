@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../hooks/useAuth';
+import { translateName } from '../utils/nameTranslator';
 import { 
   FileText, 
   MessageCircle, 
@@ -81,7 +82,7 @@ const PatientDashboard = () => {
 
   const quickActions = [
     {
-      title: 'Medical Reports',
+      title: t('reports.title'),
       icon: FileText,
       color: 'bg-indigo-500',
       href: '/reports',
@@ -141,7 +142,7 @@ const PatientDashboard = () => {
     }
   ];
 
-  if (loading) {
+  if (loading || !userProfile) {
     return (
       <div className="min-h-screen flex items-center justify-center">
         <div className="loading-dots">
@@ -161,11 +162,8 @@ const PatientDashboard = () => {
         <div className="flex items-center justify-between">
           <div>
             <h1 className="text-3xl font-bold text-gray-900 dark:text-white">
-              {t('dashboard.welcome')}, {userProfile?.name}!
+              {t('dashboard.welcome')}, {translateName(userProfile?.name, t)}!
             </h1>
-            <p className="text-gray-600 dark:text-gray-400 mt-2">
-              {t('dashboard.patient.title')}
-            </p>
           </div>
           <div className="text-right">
             <div className="text-sm text-gray-500 dark:text-gray-400">
@@ -187,7 +185,7 @@ const PatientDashboard = () => {
             </div>
             <div className="ml-4">
               <p className="text-sm font-medium text-gray-600 dark:text-gray-400">
-                Medical Reports
+                {t('reports.title')}
               </p>
               <p className="text-2xl font-bold text-gray-900 dark:text-white">
                 {stats.reports}
@@ -235,7 +233,7 @@ const PatientDashboard = () => {
             </div>
             <div className="ml-4">
               <p className="text-sm font-medium text-gray-600 dark:text-gray-400">
-                Pending Consultations
+                {t('dashboard.pendingConsultations')}
               </p>
               <p className="text-2xl font-bold text-gray-900 dark:text-white">
                 {stats.pendingConsultations}
@@ -279,7 +277,7 @@ const PatientDashboard = () => {
       {recentReports.length > 0 && (
         <div>
           <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">
-            Recent Reports
+            {t('reports.recent')}
           </h2>
           <div className="card">
             <div className="space-y-4">
